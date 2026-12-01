@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+
+{% block conteudo %}
+<h1>{{ livro.titulo }}</h1>
+<p>Livro #{{ livro.id }}</p>
+<dl>
+    <dt>Autor</dt>
+    <dd>{{ livro.autor }}</dd>
+    <dt>Ano</dt>
+    <dd>{{ livro.ano if livro.ano is not none else "Não informado" }}</dd>
+    <dt>Categoria</dt>
+    <dd>{{ livro.categoria or "Não informada" }}</dd>
+    <dt>Editora</dt>
+    <dd>{{ livro.editora or "Não informada" }}</dd>
+    <dt>Descrição</dt>
+    <dd>{{ livro.descricao or "Sem descrição" }}</dd>
+</dl>
+
+<a class="btn btn-primary" href="{{ url_for('listar_livros') }}">Voltar à lista</a>
+<a class="btn btn-warning" href="{{ url_for('editar_livro', id=livro.id) }}">Editar</a>
+<form method="post" action="{{ url_for('excluir_livro', id=livro.id) }}"
+      onsubmit="return confirm('Deseja realmente excluir este livro?')"
+      style="display: inline-block">
+    <button class="btn btn-danger" type="submit">Excluir</button>
+</form>
+{% endblock %}
