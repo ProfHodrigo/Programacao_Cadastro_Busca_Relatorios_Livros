@@ -163,4 +163,4 @@ py -m pip install -r requirements.txt
 py app.py
 ~~~
 
-**Conferimos:** abrimos o endereço exibido pelo Flask, navegamos até **Relatórios** e verificamos os dados. Comparamos o resultado com o [checklist do projeto final](../../projeto-final/checklist.md). No repositório da equipe, conferimos os arquivos com `git status`, incluímos o código e o README com `git add .` e registramos a versão testada com `git commit -m "Concluir biblioteca virtual"`. Para a Aula 9, guardamos a pasta de trabalho com `database/` e `uploads/`. O `.gitignore` mantém o banco e os anexos fora do commit.
+**Conferimos:** abrimos o endereço exibido pelo Flask, navegamos até **Relatórios** e verificamos os dados. No repositório da equipe, conferimos os arquivos com `git status`, incluímos o código e o README com `git add .` e registramos a versão testada com `git commit -m "Concluir biblioteca virtual"`. Para a Aula 9, guardamos a pasta de trabalho com `database/` e `uploads/`. O `.gitignore` mantém o banco e os anexos fora do commit.
