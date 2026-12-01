@@ -2,7 +2,7 @@
 
 **Data:** 01/12/2026
 
-Continuamos na pasta do projeto da Aula 6, com o mesmo banco. Com o ambiente virtual ativo, executamos `python app.py` e abrimos `http://127.0.0.1:5000/livros`. Em **Livros**, filtramos por *horta*, abrimos os detalhes de um resultado e voltamos à lista. Assim conferimos a busca da Aula 6 antes de alterar o formulário. Depois de editar o código ou os templates de cada exercício, encerramos o servidor com `Ctrl+C`, executamos `python app.py` novamente e atualizamos a página. A pasta [projeto](projeto/) contém a versão concluída para conferência.
+Continuamos na pasta do projeto da Aula 6, com o mesmo banco. Com o ambiente virtual ativo, executamos `python app.py` e abrimos `http://127.0.0.1:5000/livros`. Em **Livros**, filtramos por *horta*, abrimos os detalhes de um resultado e voltamos à lista. Assim conferimos a busca da Aula 6 antes de alterar o formulário. Depois de editar o código ou os templates de cada exercício, encerramos o servidor com `Ctrl+C`, executamos `python app.py` novamente e atualizamos a página.
 
 ---
 
